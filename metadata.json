@@ -1,0 +1,5 @@
+{
+  "name": "CryptoChat",
+  "description": "A secure, end-to-end encrypted messaging simulator using AES-GCM.",
+  "requestFramePermissions": []
+}
